@@ -1,5 +1,5 @@
 import store from "./app/store";
-import Weather from "./weather";
+import Weather from "./Weather";
 import { Provider } from "react-redux";
 
 const App: React.FC = () => {
